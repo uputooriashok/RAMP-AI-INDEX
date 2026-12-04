@@ -1,0 +1,737 @@
+month,view,group,ai_adoption_share,connector_tool
+2023-01,overall,All businesses,0.07457520453115167,ai_index_get_adoption
+2023-01,vendor,OpenAI,0.02055800293685756,ai_index_get_adoption
+2023-01,vendor,Anthropic,0.001678204321376128,ai_index_get_adoption
+2023-01,vendor,Google,0.0473043843087896,ai_index_get_adoption
+2023-01,vendor,xAI,0.008391021606880638,ai_index_get_adoption
+2023-01,vendor,DeepSeek,0,ai_index_get_adoption
+2023-02,overall,All businesses,0.1205553335996804,ai_index_get_adoption
+2023-02,vendor,OpenAI,0.0774071114662405,ai_index_get_adoption
+2023-02,vendor,Anthropic,0.001697962445065921,ai_index_get_adoption
+2023-02,vendor,Google,0.04754294846184579,ai_index_get_adoption
+2023-02,vendor,xAI,0.008889332800639234,ai_index_get_adoption
+2023-02,vendor,DeepSeek,0,ai_index_get_adoption
+2023-03,overall,All businesses,0.2090833564109665,ai_index_get_adoption
+2023-03,vendor,OpenAI,0.1764977383919505,ai_index_get_adoption
+2023-03,vendor,Anthropic,0.002769315978953199,ai_index_get_adoption
+2023-03,vendor,Google,0.04615526631588664,ai_index_get_adoption
+2023-03,vendor,xAI,0.01052340072002216,ai_index_get_adoption
+2023-03,vendor,DeepSeek,0,ai_index_get_adoption
+2023-04,overall,All businesses,0.2439562378683607,ai_index_get_adoption
+2023-04,vendor,OpenAI,0.2164284453855655,ai_index_get_adoption
+2023-04,vendor,Anthropic,0.00185283218634198,ai_index_get_adoption
+2023-04,vendor,Google,0.04808540674077996,ai_index_get_adoption
+2023-04,vendor,xAI,0.01032292218104817,ai_index_get_adoption
+2023-04,vendor,DeepSeek,0,ai_index_get_adoption
+2023-05,overall,All businesses,0.2609709384628195,ai_index_get_adoption
+2023-05,vendor,OpenAI,0.2361562161712049,ai_index_get_adoption
+2023-05,vendor,Anthropic,0.00291448080606212,ai_index_get_adoption
+2023-05,vendor,Google,0.04729785993837955,ai_index_get_adoption
+2023-05,vendor,xAI,0.01007577650095762,ai_index_get_adoption
+2023-05,vendor,DeepSeek,0,ai_index_get_adoption
+2023-06,overall,All businesses,0.2566118656182988,ai_index_get_adoption
+2023-06,vendor,OpenAI,0.230879199428163,ai_index_get_adoption
+2023-06,vendor,Anthropic,0.002700341513779684,ai_index_get_adoption
+2023-06,vendor,Google,0.04757366372805973,ai_index_get_adoption
+2023-06,vendor,xAI,0.01032483519974585,ai_index_get_adoption
+2023-06,vendor,DeepSeek,0,ai_index_get_adoption
+2023-07,overall,All businesses,0.2449229826040309,ai_index_get_adoption
+2023-07,vendor,OpenAI,0.2445398114798069,ai_index_get_adoption
+2023-07,vendor,Anthropic,0.001456050272051498,ai_index_get_adoption
+2023-07,vendor,Google,,ai_index_get_adoption
+2023-07,vendor,xAI,0,ai_index_get_adoption
+2023-07,vendor,DeepSeek,0,ai_index_get_adoption
+2023-08,overall,All businesses,0.2533006276603419,ai_index_get_adoption
+2023-08,vendor,OpenAI,0.2530120481927711,ai_index_get_adoption
+2023-08,vendor,Anthropic,0.001875766539210735,ai_index_get_adoption
+2023-08,vendor,Google,,ai_index_get_adoption
+2023-08,vendor,xAI,0,ai_index_get_adoption
+2023-08,vendor,DeepSeek,0,ai_index_get_adoption
+2023-09,overall,All businesses,0.2642059252064109,ai_index_get_adoption
+2023-09,vendor,OpenAI,0.2630264344688822,ai_index_get_adoption
+2023-09,vendor,Anthropic,0.005689308263373344,ai_index_get_adoption
+2023-09,vendor,Google,,ai_index_get_adoption
+2023-09,vendor,xAI,0,ai_index_get_adoption
+2023-09,vendor,DeepSeek,0,ai_index_get_adoption
+2023-10,overall,All businesses,0.2719194312796209,ai_index_get_adoption
+2023-10,vendor,OpenAI,0.2704713006845708,ai_index_get_adoption
+2023-10,vendor,Anthropic,0.007503949447077409,ai_index_get_adoption
+2023-10,vendor,Google,,ai_index_get_adoption
+2023-10,vendor,xAI,0,ai_index_get_adoption
+2023-10,vendor,DeepSeek,0,ai_index_get_adoption
+2023-11,overall,All businesses,0.2809526850137284,ai_index_get_adoption
+2023-11,vendor,OpenAI,0.279100951407956,ai_index_get_adoption
+2023-11,vendor,Anthropic,0.008492433433369516,ai_index_get_adoption
+2023-11,vendor,Google,,ai_index_get_adoption
+2023-11,vendor,xAI,0,ai_index_get_adoption
+2023-11,vendor,DeepSeek,0,ai_index_get_adoption
+2023-12,overall,All businesses,0.2935157790927022,ai_index_get_adoption
+2023-12,vendor,OpenAI,0.2918515779092702,ai_index_get_adoption
+2023-12,vendor,Anthropic,0.01023175542406312,ai_index_get_adoption
+2023-12,vendor,Google,,ai_index_get_adoption
+2023-12,vendor,xAI,0,ai_index_get_adoption
+2023-12,vendor,DeepSeek,0,ai_index_get_adoption
+2024-01,overall,All businesses,0.3031248161007474,ai_index_get_adoption
+2024-01,vendor,OpenAI,0.3015359265579945,ai_index_get_adoption
+2024-01,vendor,Anthropic,0.01047490143000059,ai_index_get_adoption
+2024-01,vendor,Google,,ai_index_get_adoption
+2024-01,vendor,xAI,0,ai_index_get_adoption
+2024-01,vendor,DeepSeek,0,ai_index_get_adoption
+2024-02,overall,All businesses,0.3056276079846622,ai_index_get_adoption
+2024-02,vendor,OpenAI,0.3039359422578098,ai_index_get_adoption
+2024-02,vendor,Anthropic,0.01065749407916996,ai_index_get_adoption
+2024-02,vendor,Google,,ai_index_get_adoption
+2024-02,vendor,xAI,0,ai_index_get_adoption
+2024-02,vendor,DeepSeek,0,ai_index_get_adoption
+2024-03,overall,All businesses,0.3110299645580496,ai_index_get_adoption
+2024-03,vendor,OpenAI,0.3064654709483406,ai_index_get_adoption
+2024-03,vendor,Anthropic,0.0429062399312641,ai_index_get_adoption
+2024-03,vendor,Google,,ai_index_get_adoption
+2024-03,vendor,xAI,0,ai_index_get_adoption
+2024-03,vendor,DeepSeek,0,ai_index_get_adoption
+2024-04,overall,All businesses,0.3071260607299867,ai_index_get_adoption
+2024-04,vendor,OpenAI,0.3012473162253348,ai_index_get_adoption
+2024-04,vendor,Anthropic,0.04856354156016767,ai_index_get_adoption
+2024-04,vendor,Google,,ai_index_get_adoption
+2024-04,vendor,xAI,0,ai_index_get_adoption
+2024-04,vendor,DeepSeek,0,ai_index_get_adoption
+2024-05,overall,All businesses,0.3106226039695249,ai_index_get_adoption
+2024-05,vendor,OpenAI,0.3050419760275634,ai_index_get_adoption
+2024-05,vendor,Anthropic,0.04716843790944825,ai_index_get_adoption
+2024-05,vendor,Google,,ai_index_get_adoption
+2024-05,vendor,xAI,0,ai_index_get_adoption
+2024-05,vendor,DeepSeek,0,ai_index_get_adoption
+2024-06,overall,All businesses,0.3129956152626178,ai_index_get_adoption
+2024-06,vendor,OpenAI,0.3055788786267375,ai_index_get_adoption
+2024-06,vendor,Anthropic,0.05406287899990671,ai_index_get_adoption
+2024-06,vendor,Google,,ai_index_get_adoption
+2024-06,vendor,xAI,0,ai_index_get_adoption
+2024-06,vendor,DeepSeek,0,ai_index_get_adoption
+2024-07,overall,All businesses,0.3176822730521801,ai_index_get_adoption
+2024-07,vendor,OpenAI,0.3072730521801287,ai_index_get_adoption
+2024-07,vendor,Anthropic,0.06795032165832737,ai_index_get_adoption
+2024-07,vendor,Google,,ai_index_get_adoption
+2024-07,vendor,xAI,0,ai_index_get_adoption
+2024-07,vendor,DeepSeek,0,ai_index_get_adoption
+2024-08,overall,All businesses,0.3198806733432772,ai_index_get_adoption
+2024-08,vendor,OpenAI,0.3068825910931174,ai_index_get_adoption
+2024-08,vendor,Anthropic,0.07679522693373109,ai_index_get_adoption
+2024-08,vendor,Google,,ai_index_get_adoption
+2024-08,vendor,xAI,0,ai_index_get_adoption
+2024-08,vendor,DeepSeek,0,ai_index_get_adoption
+2024-09,overall,All businesses,0.3284279565484731,ai_index_get_adoption
+2024-09,vendor,OpenAI,0.3156384505021521,ai_index_get_adoption
+2024-09,vendor,Anthropic,0.08382865341258455,ai_index_get_adoption
+2024-09,vendor,Google,,ai_index_get_adoption
+2024-09,vendor,xAI,4.099200655872105e-05,ai_index_get_adoption
+2024-09,vendor,DeepSeek,0,ai_index_get_adoption
+2024-10,overall,All businesses,0.3344656592870251,ai_index_get_adoption
+2024-10,vendor,OpenAI,0.3191206903283745,ai_index_get_adoption
+2024-10,vendor,Anthropic,0.09058607629534185,ai_index_get_adoption
+2024-10,vendor,Google,,ai_index_get_adoption
+2024-10,vendor,xAI,0.0005466401155753387,ai_index_get_adoption
+2024-10,vendor,DeepSeek,0,ai_index_get_adoption
+2024-11,overall,All businesses,0.3410248612483844,ai_index_get_adoption
+2024-11,vendor,OpenAI,0.3237664411160952,ai_index_get_adoption
+2024-11,vendor,Anthropic,0.09788641374591348,ai_index_get_adoption
+2024-11,vendor,Google,,ai_index_get_adoption
+2024-11,vendor,xAI,0.0001140424237816468,ai_index_get_adoption
+2024-11,vendor,DeepSeek,0,ai_index_get_adoption
+2024-12,overall,All businesses,0.3443776572350095,ai_index_get_adoption
+2024-12,vendor,OpenAI,0.3271880955871573,ai_index_get_adoption
+2024-12,vendor,Anthropic,0.1010482333968626,ai_index_get_adoption
+2024-12,vendor,Google,,ai_index_get_adoption
+2024-12,vendor,xAI,0.0002199091042369154,ai_index_get_adoption
+2024-12,vendor,DeepSeek,0,ai_index_get_adoption
+2025-01,overall,All businesses,0.3548996292928586,ai_index_get_adoption
+2025-01,vendor,OpenAI,0.3373085262642512,ai_index_get_adoption
+2025-01,vendor,Anthropic,0.1057214800307757,ai_index_get_adoption
+2025-01,vendor,Google,,ai_index_get_adoption
+2025-01,vendor,xAI,0.001259005385745261,ai_index_get_adoption
+2025-01,vendor,DeepSeek,0,ai_index_get_adoption
+2025-02,overall,All businesses,0.3658396817906021,ai_index_get_adoption
+2025-02,vendor,OpenAI,0.3475021910604733,ai_index_get_adoption
+2025-02,vendor,Anthropic,0.1097215667767815,ai_index_get_adoption
+2025-02,vendor,Google,,ai_index_get_adoption
+2025-02,vendor,xAI,0.006573181419807186,ai_index_get_adoption
+2025-02,vendor,DeepSeek,0,ai_index_get_adoption
+2025-03,overall,All businesses,0.3741021036428938,ai_index_get_adoption
+2025-03,vendor,OpenAI,0.3539315033350436,ai_index_get_adoption
+2025-03,vendor,Anthropic,0.1189071318624936,ai_index_get_adoption
+2025-03,vendor,Google,,ai_index_get_adoption
+2025-03,vendor,xAI,0.009459979476654695,ai_index_get_adoption
+2025-03,vendor,DeepSeek,0,ai_index_get_adoption
+2025-04,overall,All businesses,0.3891693861215442,ai_index_get_adoption
+2025-04,vendor,OpenAI,0.3713441290560926,ai_index_get_adoption
+2025-04,vendor,Anthropic,0.1181269626254541,ai_index_get_adoption
+2025-04,vendor,Google,,ai_index_get_adoption
+2025-04,vendor,xAI,0.009605319869466165,ai_index_get_adoption
+2025-04,vendor,DeepSeek,0,ai_index_get_adoption
+2025-05,overall,All businesses,0.4021033920900607,ai_index_get_adoption
+2025-05,vendor,OpenAI,0.3841504962227818,ai_index_get_adoption
+2025-05,vendor,Anthropic,0.1232113760924308,ai_index_get_adoption
+2025-05,vendor,Google,,ai_index_get_adoption
+2025-05,vendor,xAI,0.01001333135831729,ai_index_get_adoption
+2025-05,vendor,DeepSeek,0,ai_index_get_adoption
+2025-06,overall,All businesses,0.4112112112112112,ai_index_get_adoption
+2025-06,vendor,OpenAI,0.3910767910767911,ai_index_get_adoption
+2025-06,vendor,Anthropic,0.1355355355355355,ai_index_get_adoption
+2025-06,vendor,Google,,ai_index_get_adoption
+2025-06,vendor,xAI,0.009380809380809381,ai_index_get_adoption
+2025-06,vendor,DeepSeek,0,ai_index_get_adoption
+2025-07,overall,All businesses,0.4246575342465753,ai_index_get_adoption
+2025-07,vendor,OpenAI,0.3998407774453016,ai_index_get_adoption
+2025-07,vendor,Anthropic,0.1485985669970077,ai_index_get_adoption
+2025-07,vendor,Google,,ai_index_get_adoption
+2025-07,vendor,xAI,0.02435007000301974,ai_index_get_adoption
+2025-07,vendor,DeepSeek,0,ai_index_get_adoption
+2025-08,overall,All businesses,0.4342855641113243,ai_index_get_adoption
+2025-08,vendor,OpenAI,0.4071903497936979,ai_index_get_adoption
+2025-08,vendor,Anthropic,0.1558960342697958,ai_index_get_adoption
+2025-08,vendor,Google,,ai_index_get_adoption
+2025-08,vendor,xAI,0.02223331844103966,ai_index_get_adoption
+2025-08,vendor,DeepSeek,2.628051825181993e-05,ai_index_get_adoption
+2025-09,overall,All businesses,0.4371757274983081,ai_index_get_adoption
+2025-09,vendor,OpenAI,0.4095796676441838,ai_index_get_adoption
+2025-09,vendor,Anthropic,0.1594104819911271,ai_index_get_adoption
+2025-09,vendor,Google,,ai_index_get_adoption
+2025-09,vendor,xAI,0.02025214928440735,ai_index_get_adoption
+2025-09,vendor,DeepSeek,0,ai_index_get_adoption
+2025-10,overall,All businesses,0.4353631836007988,ai_index_get_adoption
+2025-10,vendor,OpenAI,0.4060823328441162,ai_index_get_adoption
+2025-10,vendor,Anthropic,0.1657002622524842,ai_index_get_adoption
+2025-10,vendor,Google,,ai_index_get_adoption
+2025-10,vendor,xAI,0.02011404374082718,ai_index_get_adoption
+2025-10,vendor,DeepSeek,4.81197218680076e-05,ai_index_get_adoption
+2025-11,overall,All businesses,0.4435221430929586,ai_index_get_adoption
+2025-11,vendor,OpenAI,0.410790925812385,ai_index_get_adoption
+2025-11,vendor,Anthropic,0.1716974013111352,ai_index_get_adoption
+2025-11,vendor,Google,,ai_index_get_adoption
+2025-11,vendor,xAI,0.01976135452530302,ai_index_get_adoption
+2025-11,vendor,DeepSeek,2.358156864594633e-05,ai_index_get_adoption
+2025-12,overall,All businesses,0.4442228818744193,ai_index_get_adoption
+2025-12,vendor,OpenAI,0.4094174163286579,ai_index_get_adoption
+2025-12,vendor,Anthropic,0.1775622578232988,ai_index_get_adoption
+2025-12,vendor,Google,,ai_index_get_adoption
+2025-12,vendor,xAI,0.02114160114205434,ai_index_get_adoption
+2025-12,vendor,DeepSeek,0.0001586186580861526,ai_index_get_adoption
+2026-01,overall,All businesses,0.4543718396666594,ai_index_get_adoption
+2026-01,vendor,OpenAI,0.4079298595889668,ai_index_get_adoption
+2026-01,vendor,Anthropic,0.2106599535580199,ai_index_get_adoption
+2026-01,vendor,Google,,ai_index_get_adoption
+2026-01,vendor,xAI,0.02189717658803359,ai_index_get_adoption
+2026-01,vendor,DeepSeek,0.0003255278977408364,ai_index_get_adoption
+2026-02,overall,All businesses,0.476681989134977,ai_index_get_adoption
+2026-02,vendor,OpenAI,0.4084203928123694,ai_index_get_adoption
+2026-02,vendor,Anthropic,0.2688675302966987,ai_index_get_adoption
+2026-02,vendor,Google,,ai_index_get_adoption
+2026-02,vendor,xAI,0.02175094024237359,ai_index_get_adoption
+2026-02,vendor,DeepSeek,8.357709987463435e-05,ai_index_get_adoption
+2026-03,overall,All businesses,0.5008077544426495,ai_index_get_adoption
+2026-03,vendor,OpenAI,0.4000157610622956,ai_index_get_adoption
+2026-03,vendor,Anthropic,0.3363607707159463,ai_index_get_adoption
+2026-03,vendor,Google,,ai_index_get_adoption
+2026-03,vendor,xAI,0.02159265534497025,ai_index_get_adoption
+2026-03,vendor,DeepSeek,0.0002955199180424761,ai_index_get_adoption
+2026-04,overall,All businesses,0.5193072650855599,ai_index_get_adoption
+2026-04,vendor,OpenAI,0.3935755028519964,ai_index_get_adoption
+2026-04,vendor,Anthropic,0.3812105974181927,ai_index_get_adoption
+2026-04,vendor,Google,,ai_index_get_adoption
+2026-04,vendor,xAI,0.02277844491143801,ai_index_get_adoption
+2026-04,vendor,DeepSeek,0.001069498649054338,ai_index_get_adoption
+2026-05,overall,All businesses,0.5318178540524949,ai_index_get_adoption
+2026-05,vendor,OpenAI,0.3928288145370638,ai_index_get_adoption
+2026-05,vendor,Anthropic,0.4061328237669455,ai_index_get_adoption
+2026-05,vendor,Google,,ai_index_get_adoption
+2026-05,vendor,xAI,0.02430054802422844,ai_index_get_adoption
+2026-05,vendor,DeepSeek,0.001694548601096049,ai_index_get_adoption
+2026-06,overall,All businesses,0.5391545872754101,ai_index_get_adoption
+2026-06,vendor,OpenAI,0.3911639614616787,ai_index_get_adoption
+2026-06,vendor,Anthropic,0.4199461852269768,ai_index_get_adoption
+2026-06,vendor,Google,,ai_index_get_adoption
+2026-06,vendor,xAI,0.02343546567138269,ai_index_get_adoption
+2026-06,vendor,DeepSeek,0.00144084714868501,ai_index_get_adoption
+2026-07,overall,All businesses,0.5477152107880771,ai_index_get_adoption
+2026-07,vendor,OpenAI,0.3942387930171234,ai_index_get_adoption
+2026-07,vendor,Anthropic,0.4310724657031276,ai_index_get_adoption
+2026-07,vendor,Google,,ai_index_get_adoption
+2026-07,vendor,xAI,0.02825528221903268,ai_index_get_adoption
+2026-07,vendor,DeepSeek,0.001251710671250709,ai_index_get_adoption
+2026-08,overall,All businesses,0.5516721952470234,ai_index_get_adoption
+2026-08,vendor,OpenAI,0.3948367866929475,ai_index_get_adoption
+2026-08,vendor,Anthropic,0.434306042978703,ai_index_get_adoption
+2026-08,vendor,Google,,ai_index_get_adoption
+2026-08,vendor,xAI,0.03485409355319456,ai_index_get_adoption
+2026-08,vendor,DeepSeek,0.002035158566094579,ai_index_get_adoption
+2026-09,overall,All businesses,0.5582522777640975,ai_index_get_adoption
+2026-09,vendor,OpenAI,0.4061499630632849,ai_index_get_adoption
+2026-09,vendor,Anthropic,0.4369151686776656,ai_index_get_adoption
+2026-09,vendor,Google,,ai_index_get_adoption
+2026-09,vendor,xAI,0.04112287613888205,ai_index_get_adoption
+2026-09,vendor,DeepSeek,0.002616350652548634,ai_index_get_adoption
+2026-10,overall,All businesses,0.5679627439384979,ai_index_get_adoption
+2026-10,vendor,OpenAI,0.4056475458308693,ai_index_get_adoption
+2026-10,vendor,Anthropic,0.4477823772915435,ai_index_get_adoption
+2026-10,vendor,Google,,ai_index_get_adoption
+2026-10,vendor,xAI,0.06272915434654051,ai_index_get_adoption
+2026-10,vendor,DeepSeek,0.001966292134831461,ai_index_get_adoption
+2023-01,sector,Technology,0.1537048377219841,ai_index_get_adoption_by_sector
+2023-01,sector,Finance,0.08649789029535865,ai_index_get_adoption_by_sector
+2023-01,sector,Manufacturing,0.04310344827586207,ai_index_get_adoption_by_sector
+2023-01,sector,Retail,0.05288461538461538,ai_index_get_adoption_by_sector
+2023-01,sector,Health Care,0.03883495145631068,ai_index_get_adoption_by_sector
+2023-01,sector,Construction,0.01273885350318471,ai_index_get_adoption_by_sector
+2023-01,sector,Accommodation and Food Services,0.01739130434782609,ai_index_get_adoption_by_sector
+2023-02,sector,Technology,0.2473684210526316,ai_index_get_adoption_by_sector
+2023-02,sector,Finance,0.1373346897253306,ai_index_get_adoption_by_sector
+2023-02,sector,Manufacturing,0.06872037914691943,ai_index_get_adoption_by_sector
+2023-02,sector,Retail,0.08163265306122448,ai_index_get_adoption_by_sector
+2023-02,sector,Health Care,0.05029585798816568,ai_index_get_adoption_by_sector
+2023-02,sector,Construction,0.02226720647773279,ai_index_get_adoption_by_sector
+2023-02,sector,Accommodation and Food Services,0.0398406374501992,ai_index_get_adoption_by_sector
+2023-03,sector,Technology,0.4094360086767896,ai_index_get_adoption_by_sector
+2023-03,sector,Finance,0.2796528447444552,ai_index_get_adoption_by_sector
+2023-03,sector,Manufacturing,0.1299559471365639,ai_index_get_adoption_by_sector
+2023-03,sector,Retail,0.1347826086956522,ai_index_get_adoption_by_sector
+2023-03,sector,Health Care,0.09655172413793103,ai_index_get_adoption_by_sector
+2023-03,sector,Construction,0.0484171322160149,ai_index_get_adoption_by_sector
+2023-03,sector,Accommodation and Food Services,0.06037735849056604,ai_index_get_adoption_by_sector
+2023-04,sector,Technology,0.4691422594142259,ai_index_get_adoption_by_sector
+2023-04,sector,Finance,0.3280373831775701,ai_index_get_adoption_by_sector
+2023-04,sector,Manufacturing,0.1576763485477178,ai_index_get_adoption_by_sector
+2023-04,sector,Retail,0.1649048625792812,ai_index_get_adoption_by_sector
+2023-04,sector,Health Care,0.1090425531914894,ai_index_get_adoption_by_sector
+2023-04,sector,Construction,0.0721830985915493,ai_index_get_adoption_by_sector
+2023-04,sector,Accommodation and Food Services,0.07553956834532374,ai_index_get_adoption_by_sector
+2023-05,sector,Technology,0.4970059880239521,ai_index_get_adoption_by_sector
+2023-05,sector,Finance,0.3502673796791444,ai_index_get_adoption_by_sector
+2023-05,sector,Manufacturing,0.1653696498054475,ai_index_get_adoption_by_sector
+2023-05,sector,Retail,0.1615541922290389,ai_index_get_adoption_by_sector
+2023-05,sector,Health Care,0.1386138613861386,ai_index_get_adoption_by_sector
+2023-05,sector,Construction,0.06743421052631579,ai_index_get_adoption_by_sector
+2023-05,sector,Accommodation and Food Services,0.08843537414965986,ai_index_get_adoption_by_sector
+2023-06,sector,Technology,0.5019474196689386,ai_index_get_adoption_by_sector
+2023-06,sector,Finance,0.3385146804835924,ai_index_get_adoption_by_sector
+2023-06,sector,Manufacturing,0.1697936210131332,ai_index_get_adoption_by_sector
+2023-06,sector,Retail,0.1716981132075472,ai_index_get_adoption_by_sector
+2023-06,sector,Health Care,0.1461716937354988,ai_index_get_adoption_by_sector
+2023-06,sector,Construction,0.06708268330733229,ai_index_get_adoption_by_sector
+2023-06,sector,Accommodation and Food Services,0.07667731629392971,ai_index_get_adoption_by_sector
+2023-07,sector,Technology,0.4732354334438655,ai_index_get_adoption_by_sector
+2023-07,sector,Finance,0.3474503025064823,ai_index_get_adoption_by_sector
+2023-07,sector,Manufacturing,0.1697777777777778,ai_index_get_adoption_by_sector
+2023-07,sector,Retail,0.1503759398496241,ai_index_get_adoption_by_sector
+2023-07,sector,Health Care,0.1373626373626374,ai_index_get_adoption_by_sector
+2023-07,sector,Construction,0.06716417910447761,ai_index_get_adoption_by_sector
+2023-07,sector,Accommodation and Food Services,0.07120743034055728,ai_index_get_adoption_by_sector
+2023-08,sector,Technology,0.4742498880429915,ai_index_get_adoption_by_sector
+2023-08,sector,Finance,0.3608587943848059,ai_index_get_adoption_by_sector
+2023-08,sector,Manufacturing,0.1745762711864407,ai_index_get_adoption_by_sector
+2023-08,sector,Retail,0.1517857142857143,ai_index_get_adoption_by_sector
+2023-08,sector,Health Care,0.1406882591093117,ai_index_get_adoption_by_sector
+2023-08,sector,Construction,0.07983193277310924,ai_index_get_adoption_by_sector
+2023-08,sector,Accommodation and Food Services,0.08211143695014662,ai_index_get_adoption_by_sector
+2023-09,sector,Technology,0.4955985915492958,ai_index_get_adoption_by_sector
+2023-09,sector,Finance,0.3664245359160613,ai_index_get_adoption_by_sector
+2023-09,sector,Manufacturing,0.1910569105691057,ai_index_get_adoption_by_sector
+2023-09,sector,Retail,0.1643356643356643,ai_index_get_adoption_by_sector
+2023-09,sector,Health Care,0.1573359073359073,ai_index_get_adoption_by_sector
+2023-09,sector,Construction,0.0846774193548387,ai_index_get_adoption_by_sector
+2023-09,sector,Accommodation and Food Services,0.09523809523809523,ai_index_get_adoption_by_sector
+2023-10,sector,Technology,0.5143945808636748,ai_index_get_adoption_by_sector
+2023-10,sector,Finance,0.3747072599531616,ai_index_get_adoption_by_sector
+2023-10,sector,Manufacturing,0.2027863777089783,ai_index_get_adoption_by_sector
+2023-10,sector,Retail,0.1464226289517471,ai_index_get_adoption_by_sector
+2023-10,sector,Health Care,0.152135231316726,ai_index_get_adoption_by_sector
+2023-10,sector,Construction,0.0850253807106599,ai_index_get_adoption_by_sector
+2023-10,sector,Accommodation and Food Services,0.1185983827493261,ai_index_get_adoption_by_sector
+2023-11,sector,Technology,0.533195020746888,ai_index_get_adoption_by_sector
+2023-11,sector,Finance,0.3868725868725869,ai_index_get_adoption_by_sector
+2023-11,sector,Manufacturing,0.2136945071482318,ai_index_get_adoption_by_sector
+2023-11,sector,Retail,0.1742671009771987,ai_index_get_adoption_by_sector
+2023-11,sector,Health Care,0.1591489361702128,ai_index_get_adoption_by_sector
+2023-11,sector,Construction,0.09101796407185629,ai_index_get_adoption_by_sector
+2023-11,sector,Accommodation and Food Services,0.1154855643044619,ai_index_get_adoption_by_sector
+2023-12,sector,Technology,0.5436105476673428,ai_index_get_adoption_by_sector
+2023-12,sector,Finance,0.4079341317365269,ai_index_get_adoption_by_sector
+2023-12,sector,Manufacturing,0.2292576419213974,ai_index_get_adoption_by_sector
+2023-12,sector,Retail,0.1986970684039088,ai_index_get_adoption_by_sector
+2023-12,sector,Health Care,0.1650326797385621,ai_index_get_adoption_by_sector
+2023-12,sector,Construction,0.09836065573770492,ai_index_get_adoption_by_sector
+2023-12,sector,Accommodation and Food Services,0.1296758104738155,ai_index_get_adoption_by_sector
+2024-01,sector,Technology,0.5543735224586288,ai_index_get_adoption_by_sector
+2024-01,sector,Finance,0.4215473608098337,ai_index_get_adoption_by_sector
+2024-01,sector,Manufacturing,0.2393282015395381,ai_index_get_adoption_by_sector
+2024-01,sector,Retail,0.2150706436420722,ai_index_get_adoption_by_sector
+2024-01,sector,Health Care,0.1809672386895476,ai_index_get_adoption_by_sector
+2024-01,sector,Construction,0.09944751381215469,ai_index_get_adoption_by_sector
+2024-01,sector,Accommodation and Food Services,0.1325301204819277,ai_index_get_adoption_by_sector
+2024-02,sector,Technology,0.5623556581986143,ai_index_get_adoption_by_sector
+2024-02,sector,Finance,0.4285714285714285,ai_index_get_adoption_by_sector
+2024-02,sector,Manufacturing,0.2411725516322452,ai_index_get_adoption_by_sector
+2024-02,sector,Retail,0.2164634146341463,ai_index_get_adoption_by_sector
+2024-02,sector,Health Care,0.1752958579881657,ai_index_get_adoption_by_sector
+2024-02,sector,Construction,0.1127659574468085,ai_index_get_adoption_by_sector
+2024-02,sector,Accommodation and Food Services,0.1448598130841121,ai_index_get_adoption_by_sector
+2024-03,sector,Technology,0.5757462686567164,ai_index_get_adoption_by_sector
+2024-03,sector,Finance,0.4312242090784044,ai_index_get_adoption_by_sector
+2024-03,sector,Manufacturing,0.2523719165085389,ai_index_get_adoption_by_sector
+2024-03,sector,Retail,0.2109144542772861,ai_index_get_adoption_by_sector
+2024-03,sector,Health Care,0.1792189679218968,ai_index_get_adoption_by_sector
+2024-03,sector,Construction,0.1135902636916836,ai_index_get_adoption_by_sector
+2024-03,sector,Accommodation and Food Services,0.1471861471861472,ai_index_get_adoption_by_sector
+2024-04,sector,Technology,0.5775988286969254,ai_index_get_adoption_by_sector
+2024-04,sector,Finance,0.4277148567621585,ai_index_get_adoption_by_sector
+2024-04,sector,Manufacturing,0.2454434993924666,ai_index_get_adoption_by_sector
+2024-04,sector,Retail,0.2209469153515065,ai_index_get_adoption_by_sector
+2024-04,sector,Health Care,0.1755181347150259,ai_index_get_adoption_by_sector
+2024-04,sector,Construction,0.1164958061509786,ai_index_get_adoption_by_sector
+2024-04,sector,Accommodation and Food Services,0.1467505241090147,ai_index_get_adoption_by_sector
+2024-05,sector,Technology,0.5807719799857041,ai_index_get_adoption_by_sector
+2024-05,sector,Finance,0.4305822136916187,ai_index_get_adoption_by_sector
+2024-05,sector,Manufacturing,0.2444444444444444,ai_index_get_adoption_by_sector
+2024-05,sector,Retail,0.2299168975069252,ai_index_get_adoption_by_sector
+2024-05,sector,Health Care,0.1795496043822276,ai_index_get_adoption_by_sector
+2024-05,sector,Construction,0.1311188811188811,ai_index_get_adoption_by_sector
+2024-05,sector,Accommodation and Food Services,0.1482213438735178,ai_index_get_adoption_by_sector
+2024-06,sector,Technology,0.5837421163279608,ai_index_get_adoption_by_sector
+2024-06,sector,Finance,0.4402003757044458,ai_index_get_adoption_by_sector
+2024-06,sector,Manufacturing,0.2526881720430108,ai_index_get_adoption_by_sector
+2024-06,sector,Retail,0.2172185430463576,ai_index_get_adoption_by_sector
+2024-06,sector,Health Care,0.1793103448275862,ai_index_get_adoption_by_sector
+2024-06,sector,Construction,0.1367731367731368,ai_index_get_adoption_by_sector
+2024-06,sector,Accommodation and Food Services,0.1425891181988743,ai_index_get_adoption_by_sector
+2024-07,sector,Technology,0.5962264150943396,ai_index_get_adoption_by_sector
+2024-07,sector,Finance,0.4545454545454545,ai_index_get_adoption_by_sector
+2024-07,sector,Manufacturing,0.2595656670113754,ai_index_get_adoption_by_sector
+2024-07,sector,Retail,0.2341526520051747,ai_index_get_adoption_by_sector
+2024-07,sector,Health Care,0.1754481260184682,ai_index_get_adoption_by_sector
+2024-07,sector,Construction,0.1323076923076923,ai_index_get_adoption_by_sector
+2024-07,sector,Accommodation and Food Services,0.1415929203539823,ai_index_get_adoption_by_sector
+2024-08,sector,Technology,0.5993265993265994,ai_index_get_adoption_by_sector
+2024-08,sector,Finance,0.469742360695027,ai_index_get_adoption_by_sector
+2024-08,sector,Manufacturing,0.2677865612648221,ai_index_get_adoption_by_sector
+2024-08,sector,Retail,0.2222222222222222,ai_index_get_adoption_by_sector
+2024-08,sector,Health Care,0.1879160266257041,ai_index_get_adoption_by_sector
+2024-08,sector,Construction,0.1350762527233116,ai_index_get_adoption_by_sector
+2024-08,sector,Accommodation and Food Services,0.142620232172471,ai_index_get_adoption_by_sector
+2024-09,sector,Technology,0.6094109904573873,ai_index_get_adoption_by_sector
+2024-09,sector,Finance,0.4682814302191465,ai_index_get_adoption_by_sector
+2024-09,sector,Manufacturing,0.2857829010566763,ai_index_get_adoption_by_sector
+2024-09,sector,Retail,0.2271662763466042,ai_index_get_adoption_by_sector
+2024-09,sector,Health Care,0.1897058823529412,ai_index_get_adoption_by_sector
+2024-09,sector,Construction,0.1410874053682037,ai_index_get_adoption_by_sector
+2024-09,sector,Accommodation and Food Services,0.1553398058252427,ai_index_get_adoption_by_sector
+2024-10,sector,Technology,0.616973217166828,ai_index_get_adoption_by_sector
+2024-10,sector,Finance,0.4715312327252626,ai_index_get_adoption_by_sector
+2024-10,sector,Manufacturing,0.2933579335793358,ai_index_get_adoption_by_sector
+2024-10,sector,Retail,0.2424942263279446,ai_index_get_adoption_by_sector
+2024-10,sector,Health Care,0.1930555555555556,ai_index_get_adoption_by_sector
+2024-10,sector,Construction,0.1542416452442159,ai_index_get_adoption_by_sector
+2024-10,sector,Accommodation and Food Services,0.163109756097561,ai_index_get_adoption_by_sector
+2024-11,sector,Technology,0.6267222044216597,ai_index_get_adoption_by_sector
+2024-11,sector,Finance,0.480370774263904,ai_index_get_adoption_by_sector
+2024-11,sector,Manufacturing,0.2980897378942692,ai_index_get_adoption_by_sector
+2024-11,sector,Retail,0.2511363636363637,ai_index_get_adoption_by_sector
+2024-11,sector,Health Care,0.1948283548818547,ai_index_get_adoption_by_sector
+2024-11,sector,Construction,0.1564417177914111,ai_index_get_adoption_by_sector
+2024-11,sector,Accommodation and Food Services,0.1719653179190752,ai_index_get_adoption_by_sector
+2024-12,sector,Technology,0.6261061946902655,ai_index_get_adoption_by_sector
+2024-12,sector,Finance,0.4847207586933615,ai_index_get_adoption_by_sector
+2024-12,sector,Manufacturing,0.3010160880609653,ai_index_get_adoption_by_sector
+2024-12,sector,Retail,0.2637837837837838,ai_index_get_adoption_by_sector
+2024-12,sector,Health Care,0.2085836909871245,ai_index_get_adoption_by_sector
+2024-12,sector,Construction,0.1634446397188049,ai_index_get_adoption_by_sector
+2024-12,sector,Accommodation and Food Services,0.1718538565629229,ai_index_get_adoption_by_sector
+2025-01,sector,Technology,0.6356088560885609,ai_index_get_adoption_by_sector
+2025-01,sector,Finance,0.5022807906741004,ai_index_get_adoption_by_sector
+2025-01,sector,Manufacturing,0.3147394136807817,ai_index_get_adoption_by_sector
+2025-01,sector,Retail,0.2636457260556128,ai_index_get_adoption_by_sector
+2025-01,sector,Health Care,0.217479674796748,ai_index_get_adoption_by_sector
+2025-01,sector,Construction,0.179657269209508,ai_index_get_adoption_by_sector
+2025-01,sector,Accommodation and Food Services,0.1763157894736842,ai_index_get_adoption_by_sector
+2025-02,sector,Technology,0.646274984857662,ai_index_get_adoption_by_sector
+2025-02,sector,Finance,0.524517087667162,ai_index_get_adoption_by_sector
+2025-02,sector,Manufacturing,0.32465483234714,ai_index_get_adoption_by_sector
+2025-02,sector,Retail,0.2631067961165048,ai_index_get_adoption_by_sector
+2025-02,sector,Health Care,0.2269230769230769,ai_index_get_adoption_by_sector
+2025-02,sector,Construction,0.1924508240297714,ai_index_get_adoption_by_sector
+2025-02,sector,Accommodation and Food Services,0.177639751552795,ai_index_get_adoption_by_sector
+2025-03,sector,Technology,0.6639004149377593,ai_index_get_adoption_by_sector
+2025-03,sector,Finance,0.5345402572653645,ai_index_get_adoption_by_sector
+2025-03,sector,Manufacturing,0.3379751599548363,ai_index_get_adoption_by_sector
+2025-03,sector,Retail,0.2657534246575343,ai_index_get_adoption_by_sector
+2025-03,sector,Health Care,0.2275017998560115,ai_index_get_adoption_by_sector
+2025-03,sector,Construction,0.2043542800593766,ai_index_get_adoption_by_sector
+2025-03,sector,Accommodation and Food Services,0.1875719217491369,ai_index_get_adoption_by_sector
+2025-04,sector,Technology,0.6657910099241098,ai_index_get_adoption_by_sector
+2025-04,sector,Finance,0.5507179249652617,ai_index_get_adoption_by_sector
+2025-04,sector,Manufacturing,0.3653846153846154,ai_index_get_adoption_by_sector
+2025-04,sector,Retail,0.3188798554652213,ai_index_get_adoption_by_sector
+2025-04,sector,Health Care,0.2378525314305131,ai_index_get_adoption_by_sector
+2025-04,sector,Construction,0.2112873134328358,ai_index_get_adoption_by_sector
+2025-04,sector,Accommodation and Food Services,0.1972573839662447,ai_index_get_adoption_by_sector
+2025-05,sector,Technology,0.676052332195677,ai_index_get_adoption_by_sector
+2025-05,sector,Finance,0.5668617739756866,ai_index_get_adoption_by_sector
+2025-05,sector,Manufacturing,0.3843478260869565,ai_index_get_adoption_by_sector
+2025-05,sector,Retail,0.3194690265486725,ai_index_get_adoption_by_sector
+2025-05,sector,Health Care,0.2554240631163708,ai_index_get_adoption_by_sector
+2025-05,sector,Construction,0.2316027088036118,ai_index_get_adoption_by_sector
+2025-05,sector,Accommodation and Food Services,0.1972789115646258,ai_index_get_adoption_by_sector
+2025-06,sector,Technology,0.6876927389963555,ai_index_get_adoption_by_sector
+2025-06,sector,Finance,0.5731977001326847,ai_index_get_adoption_by_sector
+2025-06,sector,Manufacturing,0.3980582524271845,ai_index_get_adoption_by_sector
+2025-06,sector,Retail,0.327070879590094,ai_index_get_adoption_by_sector
+2025-06,sector,Health Care,0.2678171939916906,ai_index_get_adoption_by_sector
+2025-06,sector,Construction,0.2434968017057569,ai_index_get_adoption_by_sector
+2025-06,sector,Accommodation and Food Services,0.2109158186864015,ai_index_get_adoption_by_sector
+2025-07,sector,Technology,0.7009857612267251,ai_index_get_adoption_by_sector
+2025-07,sector,Finance,0.5763146643864899,ai_index_get_adoption_by_sector
+2025-07,sector,Manufacturing,0.4194480102695764,ai_index_get_adoption_by_sector
+2025-07,sector,Retail,0.3459016393442623,ai_index_get_adoption_by_sector
+2025-07,sector,Health Care,0.2733616504854369,ai_index_get_adoption_by_sector
+2025-07,sector,Construction,0.2710966163880962,ai_index_get_adoption_by_sector
+2025-07,sector,Accommodation and Food Services,0.2182468694096601,ai_index_get_adoption_by_sector
+2025-08,sector,Technology,0.7049920339883166,ai_index_get_adoption_by_sector
+2025-08,sector,Finance,0.580867450344548,ai_index_get_adoption_by_sector
+2025-08,sector,Manufacturing,0.4338235294117647,ai_index_get_adoption_by_sector
+2025-08,sector,Retail,0.3434579439252337,ai_index_get_adoption_by_sector
+2025-08,sector,Health Care,0.2954677513073795,ai_index_get_adoption_by_sector
+2025-08,sector,Construction,0.2896794370602033,ai_index_get_adoption_by_sector
+2025-08,sector,Accommodation and Food Services,0.21875,ai_index_get_adoption_by_sector
+2025-09,sector,Technology,0.712987012987013,ai_index_get_adoption_by_sector
+2025-09,sector,Finance,0.5815132605304212,ai_index_get_adoption_by_sector
+2025-09,sector,Manufacturing,0.4345029239766082,ai_index_get_adoption_by_sector
+2025-09,sector,Retail,0.3439153439153439,ai_index_get_adoption_by_sector
+2025-09,sector,Health Care,0.3029126213592233,ai_index_get_adoption_by_sector
+2025-09,sector,Construction,0.2943131462333826,ai_index_get_adoption_by_sector
+2025-09,sector,Accommodation and Food Services,0.2284345047923323,ai_index_get_adoption_by_sector
+2025-10,sector,Technology,0.7130833970925784,ai_index_get_adoption_by_sector
+2025-10,sector,Finance,0.5846153846153846,ai_index_get_adoption_by_sector
+2025-10,sector,Manufacturing,0.4321229050279329,ai_index_get_adoption_by_sector
+2025-10,sector,Retail,0.347953216374269,ai_index_get_adoption_by_sector
+2025-10,sector,Health Care,0.2965023847376789,ai_index_get_adoption_by_sector
+2025-10,sector,Construction,0.2918693537178596,ai_index_get_adoption_by_sector
+2025-10,sector,Accommodation and Food Services,0.234624145785877,ai_index_get_adoption_by_sector
+2025-11,sector,Technology,0.7164518574677786,ai_index_get_adoption_by_sector
+2025-11,sector,Finance,0.5834869148544047,ai_index_get_adoption_by_sector
+2025-11,sector,Manufacturing,0.4494783086216365,ai_index_get_adoption_by_sector
+2025-11,sector,Retail,0.3602305475504323,ai_index_get_adoption_by_sector
+2025-11,sector,Health Care,0.309436913451512,ai_index_get_adoption_by_sector
+2025-11,sector,Construction,0.302177554438861,ai_index_get_adoption_by_sector
+2025-11,sector,Accommodation and Food Services,0.241839762611276,ai_index_get_adoption_by_sector
+2025-12,sector,Technology,0.7135790254761316,ai_index_get_adoption_by_sector
+2025-12,sector,Finance,0.5807596734114306,ai_index_get_adoption_by_sector
+2025-12,sector,Manufacturing,0.4541126686061888,ai_index_get_adoption_by_sector
+2025-12,sector,Retail,0.3665031534688157,ai_index_get_adoption_by_sector
+2025-12,sector,Health Care,0.3102933863749379,ai_index_get_adoption_by_sector
+2025-12,sector,Construction,0.2993112085159674,ai_index_get_adoption_by_sector
+2025-12,sector,Accommodation and Food Services,0.2491153573956122,ai_index_get_adoption_by_sector
+2026-01,sector,Technology,0.7299445916646591,ai_index_get_adoption_by_sector
+2026-01,sector,Finance,0.6039739636861939,ai_index_get_adoption_by_sector
+2026-01,sector,Manufacturing,0.4642313546423135,ai_index_get_adoption_by_sector
+2026-01,sector,Retail,0.3854024556616644,ai_index_get_adoption_by_sector
+2026-01,sector,Health Care,0.3164136622390892,ai_index_get_adoption_by_sector
+2026-01,sector,Construction,0.3115727002967359,ai_index_get_adoption_by_sector
+2026-01,sector,Accommodation and Food Services,0.259515570934256,ai_index_get_adoption_by_sector
+2026-02,sector,Technology,0.7512252042007002,ai_index_get_adoption_by_sector
+2026-02,sector,Finance,0.6532445923460899,ai_index_get_adoption_by_sector
+2026-02,sector,Manufacturing,0.4926253687315634,ai_index_get_adoption_by_sector
+2026-02,sector,Retail,0.4151193633952255,ai_index_get_adoption_by_sector
+2026-02,sector,Health Care,0.3334856098675194,ai_index_get_adoption_by_sector
+2026-02,sector,Construction,0.3179401063532046,ai_index_get_adoption_by_sector
+2026-02,sector,Accommodation and Food Services,0.2634691195795006,ai_index_get_adoption_by_sector
+2026-03,sector,Technology,0.7661001788908766,ai_index_get_adoption_by_sector
+2026-03,sector,Finance,0.6883075953356445,ai_index_get_adoption_by_sector
+2026-03,sector,Manufacturing,0.524482109227872,ai_index_get_adoption_by_sector
+2026-03,sector,Retail,0.4394703656998739,ai_index_get_adoption_by_sector
+2026-03,sector,Health Care,0.3530296519123335,ai_index_get_adoption_by_sector
+2026-03,sector,Construction,0.3493438320209974,ai_index_get_adoption_by_sector
+2026-03,sector,Accommodation and Food Services,0.288249694002448,ai_index_get_adoption_by_sector
+2026-04,sector,Technology,0.781148429035753,ai_index_get_adoption_by_sector
+2026-04,sector,Finance,0.7035800970873787,ai_index_get_adoption_by_sector
+2026-04,sector,Manufacturing,0.5526969081471451,ai_index_get_adoption_by_sector
+2026-04,sector,Retail,0.4623145400593472,ai_index_get_adoption_by_sector
+2026-04,sector,Health Care,0.3840445269016697,ai_index_get_adoption_by_sector
+2026-04,sector,Construction,0.3695014662756598,ai_index_get_adoption_by_sector
+2026-04,sector,Accommodation and Food Services,0.2841868317388858,ai_index_get_adoption_by_sector
+2026-05,sector,Technology,0.7806613645876936,ai_index_get_adoption_by_sector
+2026-05,sector,Finance,0.7208480565371025,ai_index_get_adoption_by_sector
+2026-05,sector,Manufacturing,0.5717703349282297,ai_index_get_adoption_by_sector
+2026-05,sector,Retail,0.465195246179966,ai_index_get_adoption_by_sector
+2026-05,sector,Health Care,0.4011119936457506,ai_index_get_adoption_by_sector
+2026-05,sector,Construction,0.3852534562211982,ai_index_get_adoption_by_sector
+2026-05,sector,Accommodation and Food Services,0.3016463090812533,ai_index_get_adoption_by_sector
+2026-06,sector,Technology,0.786429593296546,ai_index_get_adoption_by_sector
+2026-06,sector,Finance,0.725653547831083,ai_index_get_adoption_by_sector
+2026-06,sector,Manufacturing,0.5835610678999369,ai_index_get_adoption_by_sector
+2026-06,sector,Retail,0.4834508952794357,ai_index_get_adoption_by_sector
+2026-06,sector,Health Care,0.4066589684372594,ai_index_get_adoption_by_sector
+2026-06,sector,Construction,0.3983899042645779,ai_index_get_adoption_by_sector
+2026-06,sector,Accommodation and Food Services,0.3021728145528044,ai_index_get_adoption_by_sector
+2026-07,sector,Technology,0.7955723972875948,ai_index_get_adoption_by_sector
+2026-07,sector,Finance,0.7241187898973078,ai_index_get_adoption_by_sector
+2026-07,sector,Manufacturing,0.5962241169305724,ai_index_get_adoption_by_sector
+2026-07,sector,Retail,0.480660134089737,ai_index_get_adoption_by_sector
+2026-07,sector,Health Care,0.4180509413067552,ai_index_get_adoption_by_sector
+2026-07,sector,Construction,0.4078974571015092,ai_index_get_adoption_by_sector
+2026-07,sector,Accommodation and Food Services,0.3151485630784218,ai_index_get_adoption_by_sector
+2026-08,sector,Technology,0.7999611951882033,ai_index_get_adoption_by_sector
+2026-08,sector,Finance,0.7309753483386924,ai_index_get_adoption_by_sector
+2026-08,sector,Manufacturing,0.6028521195546005,ai_index_get_adoption_by_sector
+2026-08,sector,Retail,0.4826388888888889,ai_index_get_adoption_by_sector
+2026-08,sector,Health Care,0.4226307335356059,ai_index_get_adoption_by_sector
+2026-08,sector,Construction,0.4113961229684747,ai_index_get_adoption_by_sector
+2026-08,sector,Accommodation and Food Services,0.3260972156677678,ai_index_get_adoption_by_sector
+2026-09,sector,Technology,0.7995096190116937,ai_index_get_adoption_by_sector
+2026-09,sector,Finance,0.7391528925619835,ai_index_get_adoption_by_sector
+2026-09,sector,Manufacturing,0.6091588785046729,ai_index_get_adoption_by_sector
+2026-09,sector,Retail,0.4990467111534795,ai_index_get_adoption_by_sector
+2026-09,sector,Health Care,0.4249871991807476,ai_index_get_adoption_by_sector
+2026-09,sector,Construction,0.4307200601616845,ai_index_get_adoption_by_sector
+2026-09,sector,Accommodation and Food Services,0.3298261665141812,ai_index_get_adoption_by_sector
+2026-10,sector,Technology,0.8011332480350941,ai_index_get_adoption_by_sector
+2026-10,sector,Finance,0.7426013429495151,ai_index_get_adoption_by_sector
+2026-10,sector,Manufacturing,0.628158844765343,ai_index_get_adoption_by_sector
+2026-10,sector,Retail,0.4986238532110092,ai_index_get_adoption_by_sector
+2026-10,sector,Health Care,0.437018837018837,ai_index_get_adoption_by_sector
+2026-10,sector,Construction,0.4500537056928035,ai_index_get_adoption_by_sector
+2026-10,sector,Accommodation and Food Services,0.349647266313933,ai_index_get_adoption_by_sector
+2023-01,size,Small businesses,0.07742782152230972,ai_index_get_adoption_by_size
+2023-01,size,Medium-sized businesses,0.1344647519582245,ai_index_get_adoption_by_size
+2023-01,size,Large businesses,0.0728476821192053,ai_index_get_adoption_by_size
+2023-02,size,Small businesses,0.1226209048361935,ai_index_get_adoption_by_size
+2023-02,size,Medium-sized businesses,0.1709558823529412,ai_index_get_adoption_by_size
+2023-02,size,Large businesses,0.1103896103896104,ai_index_get_adoption_by_size
+2023-03,size,Small businesses,0.2052616363110726,ai_index_get_adoption_by_size
+2023-03,size,Medium-sized businesses,0.2540045766590389,ai_index_get_adoption_by_size
+2023-03,size,Large businesses,0.2,ai_index_get_adoption_by_size
+2023-04,size,Small businesses,0.2489082969432314,ai_index_get_adoption_by_size
+2023-04,size,Medium-sized businesses,0.287513691128149,ai_index_get_adoption_by_size
+2023-04,size,Large businesses,0.2694610778443114,ai_index_get_adoption_by_size
+2023-05,size,Small businesses,0.2614445574771109,ai_index_get_adoption_by_size
+2023-05,size,Medium-sized businesses,0.3119503362648732,ai_index_get_adoption_by_size
+2023-05,size,Large businesses,0.2857142857142857,ai_index_get_adoption_by_size
+2023-06,size,Small businesses,0.2613307618129219,ai_index_get_adoption_by_size
+2023-06,size,Medium-sized businesses,0.3087874324987727,ai_index_get_adoption_by_size
+2023-06,size,Large businesses,0.2408376963350785,ai_index_get_adoption_by_size
+2023-07,size,Small businesses,0.2364207221350078,ai_index_get_adoption_by_size
+2023-07,size,Medium-sized businesses,0.2465533088235294,ai_index_get_adoption_by_size
+2023-07,size,Large businesses,0.2682696841112683,ai_index_get_adoption_by_size
+2023-08,size,Small businesses,0.2449040321380747,ai_index_get_adoption_by_size
+2023-08,size,Medium-sized businesses,0.2509644234890699,ai_index_get_adoption_by_size
+2023-08,size,Large businesses,0.2841312056737589,ai_index_get_adoption_by_size
+2023-09,size,Small businesses,0.2523310859274135,ai_index_get_adoption_by_size
+2023-09,size,Medium-sized businesses,0.2645294725956567,ai_index_get_adoption_by_size
+2023-09,size,Large businesses,0.2971380471380471,ai_index_get_adoption_by_size
+2023-10,size,Small businesses,0.2589505329324952,ai_index_get_adoption_by_size
+2023-10,size,Medium-sized businesses,0.2694798822374878,ai_index_get_adoption_by_size
+2023-10,size,Large businesses,0.311611374407583,ai_index_get_adoption_by_size
+2023-11,size,Small businesses,0.2699115044247787,ai_index_get_adoption_by_size
+2023-11,size,Medium-sized businesses,0.27836016473231,ai_index_get_adoption_by_size
+2023-11,size,Large businesses,0.3162327718223584,ai_index_get_adoption_by_size
+2023-12,size,Small businesses,0.2821878654021047,ai_index_get_adoption_by_size
+2023-12,size,Medium-sized businesses,0.2912008654886404,ai_index_get_adoption_by_size
+2023-12,size,Large businesses,0.3295371050698016,ai_index_get_adoption_by_size
+2024-01,size,Small businesses,0.289786812097174,ai_index_get_adoption_by_size
+2024-01,size,Medium-sized businesses,0.3019161056447436,ai_index_get_adoption_by_size
+2024-01,size,Large businesses,0.3406631762652705,ai_index_get_adoption_by_size
+2024-02,size,Small businesses,0.2929678188319428,ai_index_get_adoption_by_size
+2024-02,size,Medium-sized businesses,0.2998027613412229,ai_index_get_adoption_by_size
+2024-02,size,Large businesses,0.3504016064257028,ai_index_get_adoption_by_size
+2024-03,size,Small businesses,0.2990452375539895,ai_index_get_adoption_by_size
+2024-03,size,Medium-sized businesses,0.3036944270507201,ai_index_get_adoption_by_size
+2024-03,size,Large businesses,0.3552798982188295,ai_index_get_adoption_by_size
+2024-04,size,Small businesses,0.2950032729653066,ai_index_get_adoption_by_size
+2024-04,size,Medium-sized businesses,0.3012944502306205,ai_index_get_adoption_by_size
+2024-04,size,Large businesses,0.3461195361284568,ai_index_get_adoption_by_size
+2024-05,size,Small businesses,0.2965510055225591,ai_index_get_adoption_by_size
+2024-05,size,Medium-sized businesses,0.3037037037037037,ai_index_get_adoption_by_size
+2024-05,size,Large businesses,0.3560135516657256,ai_index_get_adoption_by_size
+2024-06,size,Small businesses,0.3008517542080714,ai_index_get_adoption_by_size
+2024-06,size,Medium-sized businesses,0.3066206713546504,ai_index_get_adoption_by_size
+2024-06,size,Large businesses,0.3530045809754783,ai_index_get_adoption_by_size
+2024-07,size,Small businesses,0.3068348489293048,ai_index_get_adoption_by_size
+2024-07,size,Medium-sized businesses,0.3097423004399749,ai_index_get_adoption_by_size
+2024-07,size,Large businesses,0.3594805194805195,ai_index_get_adoption_by_size
+2024-08,size,Small businesses,0.3068981698732989,ai_index_get_adoption_by_size
+2024-08,size,Medium-sized businesses,0.3141835518474374,ai_index_get_adoption_by_size
+2024-08,size,Large businesses,0.3626048347311298,ai_index_get_adoption_by_size
+2024-09,size,Small businesses,0.3120605732828556,ai_index_get_adoption_by_size
+2024-09,size,Medium-sized businesses,0.3233984241178486,ai_index_get_adoption_by_size
+2024-09,size,Large businesses,0.3769433149964123,ai_index_get_adoption_by_size
+2024-10,size,Small businesses,0.3153523418100865,ai_index_get_adoption_by_size
+2024-10,size,Medium-sized businesses,0.332787600960489,ai_index_get_adoption_by_size
+2024-10,size,Large businesses,0.3863169897377423,ai_index_get_adoption_by_size
+2024-11,size,Small businesses,0.3192574629985785,ai_index_get_adoption_by_size
+2024-11,size,Medium-sized businesses,0.3396465982435721,ai_index_get_adoption_by_size
+2024-11,size,Large businesses,0.3993333333333333,ai_index_get_adoption_by_size
+2024-12,size,Small businesses,0.3209272479345472,ai_index_get_adoption_by_size
+2024-12,size,Medium-sized businesses,0.3445627687896785,ai_index_get_adoption_by_size
+2024-12,size,Large businesses,0.4044798621580875,ai_index_get_adoption_by_size
+2025-01,size,Small businesses,0.3272796065077563,ai_index_get_adoption_by_size
+2025-01,size,Medium-sized businesses,0.3603719457908794,ai_index_get_adoption_by_size
+2025-01,size,Large businesses,0.4168386297977714,ai_index_get_adoption_by_size
+2025-02,size,Small businesses,0.3392,ai_index_get_adoption_by_size
+2025-02,size,Medium-sized businesses,0.3725414947711791,ai_index_get_adoption_by_size
+2025-02,size,Large businesses,0.4254639792456595,ai_index_get_adoption_by_size
+2025-03,size,Small businesses,0.3440675638560835,ai_index_get_adoption_by_size
+2025-03,size,Medium-sized businesses,0.3871057000553403,ai_index_get_adoption_by_size
+2025-03,size,Large businesses,0.4321292775665399,ai_index_get_adoption_by_size
+2025-04,size,Small businesses,0.3524531260207748,ai_index_get_adoption_by_size
+2025-04,size,Medium-sized businesses,0.4087937673502284,ai_index_get_adoption_by_size
+2025-04,size,Large businesses,0.4520021941854087,ai_index_get_adoption_by_size
+2025-05,size,Small businesses,0.3622120966231821,ai_index_get_adoption_by_size
+2025-05,size,Medium-sized businesses,0.4240132150930273,ai_index_get_adoption_by_size
+2025-05,size,Large businesses,0.4691618344754876,ai_index_get_adoption_by_size
+2025-06,size,Small businesses,0.3695002391200383,ai_index_get_adoption_by_size
+2025-06,size,Medium-sized businesses,0.4375,ai_index_get_adoption_by_size
+2025-06,size,Large businesses,0.4769860211387658,ai_index_get_adoption_by_size
+2025-07,size,Small businesses,0.379782818807209,ai_index_get_adoption_by_size
+2025-07,size,Medium-sized businesses,0.4540380827314511,ai_index_get_adoption_by_size
+2025-07,size,Large businesses,0.4966188355599538,ai_index_get_adoption_by_size
+2025-08,size,Small businesses,0.3862874445766195,ai_index_get_adoption_by_size
+2025-08,size,Medium-sized businesses,0.46874255302248,ai_index_get_adoption_by_size
+2025-08,size,Large businesses,0.507171000788022,ai_index_get_adoption_by_size
+2025-09,size,Small businesses,0.3846310640032613,ai_index_get_adoption_by_size
+2025-09,size,Medium-sized businesses,0.4762964099416999,ai_index_get_adoption_by_size
+2025-09,size,Large businesses,0.5165984538426558,ai_index_get_adoption_by_size
+2025-10,size,Small businesses,0.3825239895318406,ai_index_get_adoption_by_size
+2025-10,size,Medium-sized businesses,0.4737077312676896,ai_index_get_adoption_by_size
+2025-10,size,Large businesses,0.5183560040953634,ai_index_get_adoption_by_size
+2025-11,size,Small businesses,0.3905258171482709,ai_index_get_adoption_by_size
+2025-11,size,Medium-sized businesses,0.4814841974041211,ai_index_get_adoption_by_size
+2025-11,size,Large businesses,0.5275150472914876,ai_index_get_adoption_by_size
+2025-12,size,Small businesses,0.3907875185735513,ai_index_get_adoption_by_size
+2025-12,size,Medium-sized businesses,0.4815131438341526,ai_index_get_adoption_by_size
+2025-12,size,Large businesses,0.532989977728285,ai_index_get_adoption_by_size
+2026-01,size,Small businesses,0.4001191337276093,ai_index_get_adoption_by_size
+2026-01,size,Medium-sized businesses,0.4943555647898054,ai_index_get_adoption_by_size
+2026-01,size,Large businesses,0.5444010241207384,ai_index_get_adoption_by_size
+2026-02,size,Small businesses,0.4228068759583569,ai_index_get_adoption_by_size
+2026-02,size,Medium-sized businesses,0.5186691061868943,ai_index_get_adoption_by_size
+2026-02,size,Large businesses,0.5651431573417389,ai_index_get_adoption_by_size
+2026-03,size,Small businesses,0.4427052349791791,ai_index_get_adoption_by_size
+2026-03,size,Medium-sized businesses,0.5518372703412073,ai_index_get_adoption_by_size
+2026-03,size,Large businesses,0.5961367391028085,ai_index_get_adoption_by_size
+2026-04,size,Small businesses,0.4601742160278746,ai_index_get_adoption_by_size
+2026-04,size,Medium-sized businesses,0.5727226333248278,ai_index_get_adoption_by_size
+2026-04,size,Large businesses,0.6220172201722017,ai_index_get_adoption_by_size
+2026-05,size,Small businesses,0.4728384857001157,ai_index_get_adoption_by_size
+2026-05,size,Medium-sized businesses,0.5909572809479264,ai_index_get_adoption_by_size
+2026-05,size,Large businesses,0.6292134831460674,ai_index_get_adoption_by_size
+2026-06,size,Small businesses,0.4797589373047676,ai_index_get_adoption_by_size
+2026-06,size,Medium-sized businesses,0.6012696862409962,ai_index_get_adoption_by_size
+2026-06,size,Large businesses,0.6358915175995383,ai_index_get_adoption_by_size
+2026-07,size,Small businesses,0.4890170978695274,ai_index_get_adoption_by_size
+2026-07,size,Medium-sized businesses,0.6091769326905909,ai_index_get_adoption_by_size
+2026-07,size,Large businesses,0.6488849041802085,ai_index_get_adoption_by_size
+2026-08,size,Small businesses,0.4943987197073617,ai_index_get_adoption_by_size
+2026-08,size,Medium-sized businesses,0.6134794965489241,ai_index_get_adoption_by_size
+2026-08,size,Large businesses,0.6509556907037359,ai_index_get_adoption_by_size
+2026-09,size,Small businesses,0.5002173086325854,ai_index_get_adoption_by_size
+2026-09,size,Medium-sized businesses,0.6245755037355671,ai_index_get_adoption_by_size
+2026-09,size,Large businesses,0.6564410710520767,ai_index_get_adoption_by_size
+2026-10,size,Small businesses,0.5122896797704892,ai_index_get_adoption_by_size
+2026-10,size,Medium-sized businesses,0.6320759927100017,ai_index_get_adoption_by_size
+2026-10,size,Large businesses,0.6670751633986928,ai_index_get_adoption_by_size
